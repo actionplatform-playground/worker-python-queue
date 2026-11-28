@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "worker-python-queue"
+version = "0.0.0"
+description = ""
+authors = []
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+redis = "^6.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+fakeredis = "^2.26.0"
+
+[tool.poetry.group.code-quality.dependencies]
+ruff = "^0.16.0"
+mypy = "^1.13.0"
+
+[tool.ruff]
+extend = ".code_quality/ruff.toml"
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

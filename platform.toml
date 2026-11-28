@@ -1,0 +1,18 @@
+[project]
+name = "worker-python-queue"
+type = "worker"
+stack = "python"
+template = "queue"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/worker-python-queue"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
